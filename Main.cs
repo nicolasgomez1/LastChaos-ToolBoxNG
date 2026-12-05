@@ -571,6 +571,8 @@ namespace LastChaos_ToolBoxNG
 				return;
 			}
 
+			bool bWasAtBottom = rtbConsole.GetCharIndexFromPosition(new Point(1, rtbConsole.ClientSize.Height - 1)) >= rtbConsole.TextLength - 1;
+
 			rtbConsole.SelectionFont = pConsoleFont;
 			rtbConsole.SelectionCharOffset = 0;
 
@@ -588,7 +590,8 @@ namespace LastChaos_ToolBoxNG
 			rtbConsole.SelectionColor = cStringColor;
 			rtbConsole.AppendText(strMsg + Environment.NewLine);
 
-			rtbConsole.ScrollToCaret();
+			if (bWasAtBottom)
+				rtbConsole.ScrollToCaret();
 		}
 
 		public void Logger(LogTypes lgType, string strMsg, bool bPrintStackFrame = true)

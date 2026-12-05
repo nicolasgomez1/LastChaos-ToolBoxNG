@@ -654,16 +654,19 @@
 					menuStartNkspD.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\NkspD.exe"); };
 
 					ToolStripMenuItem menuStartSeriousEditor = new("Open SeriousEditor");
-					menuStartSeriousEditor.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\WorldEditor\\SeriousEditor.exe"); };
+					menuStartSeriousEditor.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\SeriousEditor.exe"); };
 
 					ToolStripMenuItem menuStartSeriousSkaStudio = new("Open SeriousSkaStudio");
-					menuStartSeriousSkaStudio.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\SkaStudio\\SeriousSkaStudio.exe"); };
+					menuStartSeriousSkaStudio.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\SeriousSkaStudio.exe"); };
+
+					ToolStripMenuItem menuStartSeriousModeler = new("Open SeriousModeler");
+					menuStartSeriousModeler.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\Modeler.exe"); };
 
 					ToolStripMenuItem menuStartUITool = new("Open UITool");
-					menuStartUITool.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\UITool\\UITool.exe"); };
+					menuStartUITool.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\UITool.exe"); };
 
 					ToolStripMenuItem menuStartPersistentSymbolTool = new("Open PersistentSymbolTool");
-					menuStartPersistentSymbolTool.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\PersistentSymbolTool.exe"); };
+					menuStartPersistentSymbolTool.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\PersistentSymbolTool.exe"); };
 
 					ToolStripMenuItem menuStartLC = new("Open LC");
 					menuStartLC.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\LC.exe"); };
@@ -674,6 +677,8 @@
 						menuStartSeriousEditor,
 						new ToolStripSeparator(),
 						menuStartSeriousSkaStudio,
+						new ToolStripSeparator(),
+						menuStartSeriousModeler,
 						new ToolStripSeparator(),
 						menuStartUITool,
 						new ToolStripSeparator(),
