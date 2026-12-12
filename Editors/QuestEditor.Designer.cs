@@ -34,8 +34,46 @@ namespace LastChaos_ToolBoxNG
 			btnAddNew = new Button();
 			MainList = new ListBox();
 			groupBox1 = new GroupBox();
+			groupBox5 = new GroupBox();
+			groupBox4 = new GroupBox();
+			comboBox1 = new ComboBox();
+			groupBox3 = new GroupBox();
+			button1 = new Button();
+			btnItem4Required = new Button();
+			label13 = new Label();
+			btnItem3Required = new Button();
+			label14 = new Label();
+			tbItem4RequiredAmount = new TextBox();
+			cbZoneNumSelector = new ComboBox();
+			tbItem3RequiredAmount = new TextBox();
+			btnNPCID = new Button();
+			label12 = new Label();
+			label17 = new Label();
+			lbStartFrom = new Label();
+			label18 = new Label();
+			label10 = new Label();
 			cbStartFrom = new ComboBox();
+			label11 = new Label();
 			label4 = new Label();
+			label15 = new Label();
+			tbItem2RequiredAmount = new TextBox();
+			btnItem2Required = new Button();
+			label16 = new Label();
+			label6 = new Label();
+			tbItem1RequiredAmount = new TextBox();
+			btnItem1Required = new Button();
+			label9 = new Label();
+			label45 = new Label();
+			tbItem0RequiredAmount = new TextBox();
+			btnItem0Required = new Button();
+			label24 = new Label();
+			lRequiredQuest = new Label();
+			btnPreviousQuestNeeded = new Button();
+			groupBox6 = new GroupBox();
+			cbRvRGradeSelector = new ComboBox();
+			label36 = new Label();
+			cbRvRValueSelector = new ComboBox();
+			label37 = new Label();
 			tbNeededExperience = new TextBox();
 			label39 = new Label();
 			tbMaxLevel = new TextBox();
@@ -49,7 +87,6 @@ namespace LastChaos_ToolBoxNG
 			cbEnable = new CheckBox();
 			cbJob = new ComboBox();
 			label7 = new Label();
-			groupBox5 = new GroupBox();
 			btnUpdate = new Button();
 			cbType0 = new ComboBox();
 			label1 = new Label();
@@ -68,25 +105,10 @@ namespace LastChaos_ToolBoxNG
 			btnCopy = new Button();
 			btnDelete = new Button();
 			tbSearch = new TextBox();
-			groupBox6 = new GroupBox();
-			cbRvRGradeSelector = new ComboBox();
-			label36 = new Label();
-			cbRvRValueSelector = new ComboBox();
-			label37 = new Label();
-			lRequiredQuest = new Label();
-			btnPreviousQuestNeeded = new Button();
-			btnNPCID = new Button();
-			lbStartFrom = new Label();
-			cbZoneNumSelector = new ComboBox();
-			label12 = new Label();
-			comboBox1 = new ComboBox();
-			button1 = new Button();
-			label13 = new Label();
-			label14 = new Label();
+			panel1 = new Panel();
 			groupBox1.SuspendLayout();
-			groupBox5.SuspendLayout();
-			groupBox2.SuspendLayout();
 			groupBox6.SuspendLayout();
+			groupBox2.SuspendLayout();
 			SuspendLayout();
 			// 
 			// btnReload
@@ -145,6 +167,39 @@ namespace LastChaos_ToolBoxNG
 			// groupBox1
 			// 
 			groupBox1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+			groupBox1.Controls.Add(groupBox5);
+			groupBox1.Controls.Add(groupBox4);
+			groupBox1.Controls.Add(comboBox1);
+			groupBox1.Controls.Add(groupBox3);
+			groupBox1.Controls.Add(button1);
+			groupBox1.Controls.Add(btnItem4Required);
+			groupBox1.Controls.Add(label13);
+			groupBox1.Controls.Add(btnItem3Required);
+			groupBox1.Controls.Add(label14);
+			groupBox1.Controls.Add(tbItem4RequiredAmount);
+			groupBox1.Controls.Add(cbZoneNumSelector);
+			groupBox1.Controls.Add(tbItem3RequiredAmount);
+			groupBox1.Controls.Add(btnNPCID);
+			groupBox1.Controls.Add(label12);
+			groupBox1.Controls.Add(label17);
+			groupBox1.Controls.Add(lbStartFrom);
+			groupBox1.Controls.Add(label18);
+			groupBox1.Controls.Add(label10);
+			groupBox1.Controls.Add(cbStartFrom);
+			groupBox1.Controls.Add(label11);
+			groupBox1.Controls.Add(label4);
+			groupBox1.Controls.Add(label15);
+			groupBox1.Controls.Add(tbItem2RequiredAmount);
+			groupBox1.Controls.Add(btnItem2Required);
+			groupBox1.Controls.Add(label16);
+			groupBox1.Controls.Add(label6);
+			groupBox1.Controls.Add(tbItem1RequiredAmount);
+			groupBox1.Controls.Add(btnItem1Required);
+			groupBox1.Controls.Add(label9);
+			groupBox1.Controls.Add(label45);
+			groupBox1.Controls.Add(tbItem0RequiredAmount);
+			groupBox1.Controls.Add(btnItem0Required);
+			groupBox1.Controls.Add(label24);
 			groupBox1.Controls.Add(lRequiredQuest);
 			groupBox1.Controls.Add(btnPreviousQuestNeeded);
 			groupBox1.Controls.Add(groupBox6);
@@ -161,13 +216,13 @@ namespace LastChaos_ToolBoxNG
 			groupBox1.Controls.Add(cbEnable);
 			groupBox1.Controls.Add(cbJob);
 			groupBox1.Controls.Add(label7);
-			groupBox1.Controls.Add(groupBox5);
 			groupBox1.Controls.Add(btnUpdate);
 			groupBox1.Controls.Add(cbType0);
 			groupBox1.Controls.Add(label1);
 			groupBox1.Controls.Add(label3);
 			groupBox1.Controls.Add(groupBox2);
 			groupBox1.Controls.Add(tbID);
+			groupBox1.Controls.Add(panel1);
 			groupBox1.FlatStyle = FlatStyle.Flat;
 			groupBox1.ForeColor = Color.FromArgb(208, 203, 148);
 			groupBox1.ImeMode = ImeMode.On;
@@ -175,10 +230,248 @@ namespace LastChaos_ToolBoxNG
 			groupBox1.Margin = new Padding(4, 3, 4, 3);
 			groupBox1.Name = "groupBox1";
 			groupBox1.Padding = new Padding(4, 3, 4, 3);
-			groupBox1.Size = new Size(1171, 537);
+			groupBox1.Size = new Size(1015, 537);
 			groupBox1.TabIndex = 0;
 			groupBox1.TabStop = false;
 			groupBox1.Text = "Quest Data";
+			// 
+			// groupBox5
+			// 
+			groupBox5.ForeColor = Color.FromArgb(208, 203, 148);
+			groupBox5.Location = new Point(732, 352);
+			groupBox5.Margin = new Padding(4, 3, 4, 3);
+			groupBox5.Name = "groupBox5";
+			groupBox5.Padding = new Padding(4, 3, 4, 3);
+			groupBox5.Size = new Size(275, 67);
+			groupBox5.TabIndex = 1064;
+			groupBox5.TabStop = false;
+			groupBox5.Text = "Chooseable Rewards Data";
+			// 
+			// groupBox4
+			// 
+			groupBox4.ForeColor = Color.FromArgb(208, 203, 148);
+			groupBox4.Location = new Point(298, 352);
+			groupBox4.Margin = new Padding(4, 3, 4, 3);
+			groupBox4.Name = "groupBox4";
+			groupBox4.Padding = new Padding(4, 3, 4, 3);
+			groupBox4.Size = new Size(426, 67);
+			groupBox4.TabIndex = 1063;
+			groupBox4.TabStop = false;
+			groupBox4.Text = "Standard Rewards Data";
+			// 
+			// comboBox1
+			// 
+			comboBox1.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+			comboBox1.BackColor = Color.FromArgb(28, 30, 31);
+			comboBox1.DropDownStyle = ComboBoxStyle.DropDownList;
+			comboBox1.ForeColor = Color.FromArgb(208, 203, 148);
+			comboBox1.FormattingEnabled = true;
+			comboBox1.Location = new Point(807, 321);
+			comboBox1.Margin = new Padding(4, 3, 4, 3);
+			comboBox1.Name = "comboBox1";
+			comboBox1.Size = new Size(200, 23);
+			comboBox1.TabIndex = 1066;
+			// 
+			// groupBox3
+			// 
+			groupBox3.ForeColor = Color.FromArgb(208, 203, 148);
+			groupBox3.Location = new Point(8, 431);
+			groupBox3.Margin = new Padding(4, 3, 4, 3);
+			groupBox3.Name = "groupBox3";
+			groupBox3.Padding = new Padding(4, 3, 4, 3);
+			groupBox3.Size = new Size(999, 80);
+			groupBox3.TabIndex = 1062;
+			groupBox3.TabStop = false;
+			groupBox3.Text = "Objectives Data";
+			// 
+			// button1
+			// 
+			button1.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+			button1.BackColor = Color.FromArgb(40, 40, 40);
+			button1.FlatAppearance.BorderColor = Color.FromArgb(91, 85, 76);
+			button1.FlatAppearance.MouseDownBackColor = Color.FromArgb(40, 40, 40);
+			button1.FlatAppearance.MouseOverBackColor = Color.FromArgb(60, 56, 54);
+			button1.FlatStyle = FlatStyle.Flat;
+			button1.ForeColor = Color.FromArgb(208, 203, 148);
+			button1.ImageAlign = ContentAlignment.MiddleLeft;
+			button1.Location = new Point(364, 319);
+			button1.Margin = new Padding(4, 3, 4, 3);
+			button1.Name = "button1";
+			button1.Size = new Size(393, 27);
+			button1.TabIndex = 1068;
+			button1.UseVisualStyleBackColor = false;
+			// 
+			// btnItem4Required
+			// 
+			btnItem4Required.BackColor = Color.FromArgb(40, 40, 40);
+			btnItem4Required.FlatAppearance.BorderColor = Color.FromArgb(91, 85, 76);
+			btnItem4Required.FlatAppearance.MouseDownBackColor = Color.FromArgb(40, 40, 40);
+			btnItem4Required.FlatAppearance.MouseOverBackColor = Color.FromArgb(60, 56, 54);
+			btnItem4Required.FlatStyle = FlatStyle.Flat;
+			btnItem4Required.ForeColor = Color.FromArgb(208, 203, 148);
+			btnItem4Required.ImageAlign = ContentAlignment.MiddleLeft;
+			btnItem4Required.Location = new Point(644, 249);
+			btnItem4Required.Margin = new Padding(4, 3, 4, 3);
+			btnItem4Required.Name = "btnItem4Required";
+			btnItem4Required.Size = new Size(250, 27);
+			btnItem4Required.TabIndex = 1086;
+			btnItem4Required.UseVisualStyleBackColor = false;
+			// 
+			// label13
+			// 
+			label13.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+			label13.AutoSize = true;
+			label13.ForeColor = Color.FromArgb(208, 203, 148);
+			label13.Location = new Point(765, 325);
+			label13.Margin = new Padding(4, 0, 4, 0);
+			label13.Name = "label13";
+			label13.Size = new Size(34, 15);
+			label13.TabIndex = 1069;
+			label13.Text = "Zone";
+			label13.TextAlign = ContentAlignment.MiddleRight;
+			// 
+			// btnItem3Required
+			// 
+			btnItem3Required.BackColor = Color.FromArgb(40, 40, 40);
+			btnItem3Required.FlatAppearance.BorderColor = Color.FromArgb(91, 85, 76);
+			btnItem3Required.FlatAppearance.MouseDownBackColor = Color.FromArgb(40, 40, 40);
+			btnItem3Required.FlatAppearance.MouseOverBackColor = Color.FromArgb(60, 56, 54);
+			btnItem3Required.FlatStyle = FlatStyle.Flat;
+			btnItem3Required.ForeColor = Color.FromArgb(208, 203, 148);
+			btnItem3Required.ImageAlign = ContentAlignment.MiddleLeft;
+			btnItem3Required.Location = new Point(644, 216);
+			btnItem3Required.Margin = new Padding(4, 3, 4, 3);
+			btnItem3Required.Name = "btnItem3Required";
+			btnItem3Required.Size = new Size(250, 27);
+			btnItem3Required.TabIndex = 1085;
+			btnItem3Required.UseVisualStyleBackColor = false;
+			// 
+			// label14
+			// 
+			label14.AutoSize = true;
+			label14.ForeColor = Color.FromArgb(208, 203, 148);
+			label14.Location = new Point(302, 325);
+			label14.Margin = new Padding(4, 0, 4, 0);
+			label14.Name = "label14";
+			label14.Size = new Size(54, 15);
+			label14.TabIndex = 1067;
+			label14.Text = "End NPC";
+			label14.TextAlign = ContentAlignment.MiddleRight;
+			// 
+			// tbItem4RequiredAmount
+			// 
+			tbItem4RequiredAmount.BackColor = Color.FromArgb(28, 30, 31);
+			tbItem4RequiredAmount.BorderStyle = BorderStyle.FixedSingle;
+			tbItem4RequiredAmount.ForeColor = Color.FromArgb(208, 203, 148);
+			tbItem4RequiredAmount.Location = new Point(961, 251);
+			tbItem4RequiredAmount.Margin = new Padding(4, 3, 4, 3);
+			tbItem4RequiredAmount.Name = "tbItem4RequiredAmount";
+			tbItem4RequiredAmount.Size = new Size(46, 23);
+			tbItem4RequiredAmount.TabIndex = 1084;
+			tbItem4RequiredAmount.TextAlign = HorizontalAlignment.Center;
+			// 
+			// cbZoneNumSelector
+			// 
+			cbZoneNumSelector.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+			cbZoneNumSelector.BackColor = Color.FromArgb(28, 30, 31);
+			cbZoneNumSelector.DropDownStyle = ComboBoxStyle.DropDownList;
+			cbZoneNumSelector.ForeColor = Color.FromArgb(208, 203, 148);
+			cbZoneNumSelector.FormattingEnabled = true;
+			cbZoneNumSelector.Location = new Point(807, 288);
+			cbZoneNumSelector.Margin = new Padding(4, 3, 4, 3);
+			cbZoneNumSelector.Name = "cbZoneNumSelector";
+			cbZoneNumSelector.Size = new Size(200, 23);
+			cbZoneNumSelector.TabIndex = 1064;
+			// 
+			// tbItem3RequiredAmount
+			// 
+			tbItem3RequiredAmount.BackColor = Color.FromArgb(28, 30, 31);
+			tbItem3RequiredAmount.BorderStyle = BorderStyle.FixedSingle;
+			tbItem3RequiredAmount.ForeColor = Color.FromArgb(208, 203, 148);
+			tbItem3RequiredAmount.Location = new Point(961, 218);
+			tbItem3RequiredAmount.Margin = new Padding(4, 3, 4, 3);
+			tbItem3RequiredAmount.Name = "tbItem3RequiredAmount";
+			tbItem3RequiredAmount.Size = new Size(46, 23);
+			tbItem3RequiredAmount.TabIndex = 1083;
+			tbItem3RequiredAmount.TextAlign = HorizontalAlignment.Center;
+			// 
+			// btnNPCID
+			// 
+			btnNPCID.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+			btnNPCID.BackColor = Color.FromArgb(40, 40, 40);
+			btnNPCID.FlatAppearance.BorderColor = Color.FromArgb(91, 85, 76);
+			btnNPCID.FlatAppearance.MouseDownBackColor = Color.FromArgb(40, 40, 40);
+			btnNPCID.FlatAppearance.MouseOverBackColor = Color.FromArgb(60, 56, 54);
+			btnNPCID.FlatStyle = FlatStyle.Flat;
+			btnNPCID.ForeColor = Color.FromArgb(208, 203, 148);
+			btnNPCID.ImageAlign = ContentAlignment.MiddleLeft;
+			btnNPCID.Location = new Point(364, 286);
+			btnNPCID.Margin = new Padding(4, 3, 4, 3);
+			btnNPCID.Name = "btnNPCID";
+			btnNPCID.Size = new Size(393, 27);
+			btnNPCID.TabIndex = 1065;
+			btnNPCID.UseVisualStyleBackColor = false;
+			// 
+			// label12
+			// 
+			label12.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+			label12.AutoSize = true;
+			label12.ForeColor = Color.FromArgb(208, 203, 148);
+			label12.Location = new Point(765, 292);
+			label12.Margin = new Padding(4, 0, 4, 0);
+			label12.Name = "label12";
+			label12.Size = new Size(34, 15);
+			label12.TabIndex = 1065;
+			label12.Text = "Zone";
+			label12.TextAlign = ContentAlignment.MiddleRight;
+			// 
+			// label17
+			// 
+			label17.AutoSize = true;
+			label17.ForeColor = Color.FromArgb(208, 203, 148);
+			label17.Location = new Point(902, 255);
+			label17.Margin = new Padding(4, 0, 4, 0);
+			label17.Name = "label17";
+			label17.Size = new Size(51, 15);
+			label17.TabIndex = 1082;
+			label17.Text = "Amount";
+			label17.TextAlign = ContentAlignment.MiddleLeft;
+			// 
+			// lbStartFrom
+			// 
+			lbStartFrom.AutoSize = true;
+			lbStartFrom.ForeColor = Color.FromArgb(208, 203, 148);
+			lbStartFrom.Location = new Point(298, 292);
+			lbStartFrom.Margin = new Padding(4, 0, 4, 0);
+			lbStartFrom.Name = "lbStartFrom";
+			lbStartFrom.Size = new Size(58, 15);
+			lbStartFrom.TabIndex = 1064;
+			lbStartFrom.Text = "Start NPC";
+			lbStartFrom.TextAlign = ContentAlignment.MiddleRight;
+			// 
+			// label18
+			// 
+			label18.AutoSize = true;
+			label18.ForeColor = Color.FromArgb(208, 203, 148);
+			label18.Location = new Point(546, 255);
+			label18.Margin = new Padding(4, 0, 4, 0);
+			label18.Name = "label18";
+			label18.Size = new Size(90, 15);
+			label18.TabIndex = 1081;
+			label18.Text = "Item Required 4";
+			label18.TextAlign = ContentAlignment.MiddleRight;
+			// 
+			// label10
+			// 
+			label10.AutoSize = true;
+			label10.ForeColor = Color.FromArgb(208, 203, 148);
+			label10.Location = new Point(902, 222);
+			label10.Margin = new Padding(4, 0, 4, 0);
+			label10.Name = "label10";
+			label10.Size = new Size(51, 15);
+			label10.TabIndex = 1078;
+			label10.Text = "Amount";
+			label10.TextAlign = ContentAlignment.MiddleLeft;
 			// 
 			// cbStartFrom
 			// 
@@ -188,18 +481,30 @@ namespace LastChaos_ToolBoxNG
 			cbStartFrom.FlatStyle = FlatStyle.Flat;
 			cbStartFrom.ForeColor = Color.FromArgb(208, 203, 148);
 			cbStartFrom.FormattingEnabled = true;
-			cbStartFrom.Location = new Point(78, 22);
+			cbStartFrom.Location = new Point(368, 257);
 			cbStartFrom.Margin = new Padding(4, 3, 4, 3);
 			cbStartFrom.Name = "cbStartFrom";
-			cbStartFrom.Size = new Size(80, 23);
+			cbStartFrom.Size = new Size(170, 23);
 			cbStartFrom.TabIndex = 1059;
 			cbStartFrom.Visible = false;
+			// 
+			// label11
+			// 
+			label11.AutoSize = true;
+			label11.ForeColor = Color.FromArgb(208, 203, 148);
+			label11.Location = new Point(546, 222);
+			label11.Margin = new Padding(4, 0, 4, 0);
+			label11.Name = "label11";
+			label11.Size = new Size(90, 15);
+			label11.TabIndex = 1077;
+			label11.Text = "Item Required 3";
+			label11.TextAlign = ContentAlignment.MiddleRight;
 			// 
 			// label4
 			// 
 			label4.AutoSize = true;
 			label4.ForeColor = Color.FromArgb(208, 203, 148);
-			label4.Location = new Point(8, 26);
+			label4.Location = new Point(298, 261);
 			label4.Margin = new Padding(4, 0, 4, 0);
 			label4.Name = "label4";
 			label4.Size = new Size(62, 15);
@@ -207,6 +512,259 @@ namespace LastChaos_ToolBoxNG
 			label4.Text = "Start From";
 			label4.TextAlign = ContentAlignment.MiddleRight;
 			label4.Visible = false;
+			// 
+			// label15
+			// 
+			label15.AutoSize = true;
+			label15.ForeColor = Color.FromArgb(208, 203, 148);
+			label15.Location = new Point(902, 189);
+			label15.Margin = new Padding(4, 0, 4, 0);
+			label15.Name = "label15";
+			label15.Size = new Size(51, 15);
+			label15.TabIndex = 1074;
+			label15.Text = "Amount";
+			label15.TextAlign = ContentAlignment.MiddleLeft;
+			// 
+			// tbItem2RequiredAmount
+			// 
+			tbItem2RequiredAmount.BackColor = Color.FromArgb(28, 30, 31);
+			tbItem2RequiredAmount.BorderStyle = BorderStyle.FixedSingle;
+			tbItem2RequiredAmount.ForeColor = Color.FromArgb(208, 203, 148);
+			tbItem2RequiredAmount.Location = new Point(961, 185);
+			tbItem2RequiredAmount.Margin = new Padding(4, 3, 4, 3);
+			tbItem2RequiredAmount.Name = "tbItem2RequiredAmount";
+			tbItem2RequiredAmount.Size = new Size(46, 23);
+			tbItem2RequiredAmount.TabIndex = 1075;
+			tbItem2RequiredAmount.TextAlign = HorizontalAlignment.Center;
+			// 
+			// btnItem2Required
+			// 
+			btnItem2Required.BackColor = Color.FromArgb(40, 40, 40);
+			btnItem2Required.FlatAppearance.BorderColor = Color.FromArgb(91, 85, 76);
+			btnItem2Required.FlatAppearance.MouseDownBackColor = Color.FromArgb(40, 40, 40);
+			btnItem2Required.FlatAppearance.MouseOverBackColor = Color.FromArgb(60, 56, 54);
+			btnItem2Required.FlatStyle = FlatStyle.Flat;
+			btnItem2Required.ForeColor = Color.FromArgb(208, 203, 148);
+			btnItem2Required.ImageAlign = ContentAlignment.MiddleLeft;
+			btnItem2Required.Location = new Point(644, 183);
+			btnItem2Required.Margin = new Padding(4, 3, 4, 3);
+			btnItem2Required.Name = "btnItem2Required";
+			btnItem2Required.Size = new Size(250, 27);
+			btnItem2Required.TabIndex = 1072;
+			btnItem2Required.UseVisualStyleBackColor = false;
+			// 
+			// label16
+			// 
+			label16.AutoSize = true;
+			label16.ForeColor = Color.FromArgb(208, 203, 148);
+			label16.Location = new Point(546, 189);
+			label16.Margin = new Padding(4, 0, 4, 0);
+			label16.Name = "label16";
+			label16.Size = new Size(90, 15);
+			label16.TabIndex = 1073;
+			label16.Text = "Item Required 2";
+			label16.TextAlign = ContentAlignment.MiddleRight;
+			// 
+			// label6
+			// 
+			label6.AutoSize = true;
+			label6.ForeColor = Color.FromArgb(208, 203, 148);
+			label6.Location = new Point(902, 156);
+			label6.Margin = new Padding(4, 0, 4, 0);
+			label6.Name = "label6";
+			label6.Size = new Size(51, 15);
+			label6.TabIndex = 1070;
+			label6.Text = "Amount";
+			label6.TextAlign = ContentAlignment.MiddleLeft;
+			// 
+			// tbItem1RequiredAmount
+			// 
+			tbItem1RequiredAmount.BackColor = Color.FromArgb(28, 30, 31);
+			tbItem1RequiredAmount.BorderStyle = BorderStyle.FixedSingle;
+			tbItem1RequiredAmount.ForeColor = Color.FromArgb(208, 203, 148);
+			tbItem1RequiredAmount.Location = new Point(961, 152);
+			tbItem1RequiredAmount.Margin = new Padding(4, 3, 4, 3);
+			tbItem1RequiredAmount.Name = "tbItem1RequiredAmount";
+			tbItem1RequiredAmount.Size = new Size(46, 23);
+			tbItem1RequiredAmount.TabIndex = 1071;
+			tbItem1RequiredAmount.TextAlign = HorizontalAlignment.Center;
+			// 
+			// btnItem1Required
+			// 
+			btnItem1Required.BackColor = Color.FromArgb(40, 40, 40);
+			btnItem1Required.FlatAppearance.BorderColor = Color.FromArgb(91, 85, 76);
+			btnItem1Required.FlatAppearance.MouseDownBackColor = Color.FromArgb(40, 40, 40);
+			btnItem1Required.FlatAppearance.MouseOverBackColor = Color.FromArgb(60, 56, 54);
+			btnItem1Required.FlatStyle = FlatStyle.Flat;
+			btnItem1Required.ForeColor = Color.FromArgb(208, 203, 148);
+			btnItem1Required.ImageAlign = ContentAlignment.MiddleLeft;
+			btnItem1Required.Location = new Point(644, 150);
+			btnItem1Required.Margin = new Padding(4, 3, 4, 3);
+			btnItem1Required.Name = "btnItem1Required";
+			btnItem1Required.Size = new Size(250, 27);
+			btnItem1Required.TabIndex = 1068;
+			btnItem1Required.UseVisualStyleBackColor = false;
+			// 
+			// label9
+			// 
+			label9.AutoSize = true;
+			label9.ForeColor = Color.FromArgb(208, 203, 148);
+			label9.Location = new Point(546, 156);
+			label9.Margin = new Padding(4, 0, 4, 0);
+			label9.Name = "label9";
+			label9.Size = new Size(90, 15);
+			label9.TabIndex = 1069;
+			label9.Text = "Item Required 1";
+			label9.TextAlign = ContentAlignment.MiddleRight;
+			// 
+			// label45
+			// 
+			label45.AutoSize = true;
+			label45.ForeColor = Color.FromArgb(208, 203, 148);
+			label45.Location = new Point(902, 123);
+			label45.Margin = new Padding(4, 0, 4, 0);
+			label45.Name = "label45";
+			label45.Size = new Size(51, 15);
+			label45.TabIndex = 1066;
+			label45.Text = "Amount";
+			label45.TextAlign = ContentAlignment.MiddleLeft;
+			// 
+			// tbItem0RequiredAmount
+			// 
+			tbItem0RequiredAmount.BackColor = Color.FromArgb(28, 30, 31);
+			tbItem0RequiredAmount.BorderStyle = BorderStyle.FixedSingle;
+			tbItem0RequiredAmount.ForeColor = Color.FromArgb(208, 203, 148);
+			tbItem0RequiredAmount.Location = new Point(961, 119);
+			tbItem0RequiredAmount.Margin = new Padding(4, 3, 4, 3);
+			tbItem0RequiredAmount.Name = "tbItem0RequiredAmount";
+			tbItem0RequiredAmount.Size = new Size(46, 23);
+			tbItem0RequiredAmount.TabIndex = 1067;
+			tbItem0RequiredAmount.TextAlign = HorizontalAlignment.Center;
+			// 
+			// btnItem0Required
+			// 
+			btnItem0Required.BackColor = Color.FromArgb(40, 40, 40);
+			btnItem0Required.FlatAppearance.BorderColor = Color.FromArgb(91, 85, 76);
+			btnItem0Required.FlatAppearance.MouseDownBackColor = Color.FromArgb(40, 40, 40);
+			btnItem0Required.FlatAppearance.MouseOverBackColor = Color.FromArgb(60, 56, 54);
+			btnItem0Required.FlatStyle = FlatStyle.Flat;
+			btnItem0Required.ForeColor = Color.FromArgb(208, 203, 148);
+			btnItem0Required.ImageAlign = ContentAlignment.MiddleLeft;
+			btnItem0Required.Location = new Point(644, 117);
+			btnItem0Required.Margin = new Padding(4, 3, 4, 3);
+			btnItem0Required.Name = "btnItem0Required";
+			btnItem0Required.Size = new Size(250, 27);
+			btnItem0Required.TabIndex = 1064;
+			btnItem0Required.UseVisualStyleBackColor = false;
+			// 
+			// label24
+			// 
+			label24.AutoSize = true;
+			label24.ForeColor = Color.FromArgb(208, 203, 148);
+			label24.Location = new Point(546, 123);
+			label24.Margin = new Padding(4, 0, 4, 0);
+			label24.Name = "label24";
+			label24.Size = new Size(90, 15);
+			label24.TabIndex = 1065;
+			label24.Text = "Item Required 0";
+			label24.TextAlign = ContentAlignment.MiddleRight;
+			// 
+			// lRequiredQuest
+			// 
+			lRequiredQuest.AutoSize = true;
+			lRequiredQuest.ForeColor = Color.FromArgb(208, 203, 148);
+			lRequiredQuest.Location = new Point(546, 90);
+			lRequiredQuest.Margin = new Padding(4, 0, 4, 0);
+			lRequiredQuest.Name = "lRequiredQuest";
+			lRequiredQuest.Size = new Size(130, 15);
+			lRequiredQuest.TabIndex = 1063;
+			lRequiredQuest.Text = "Previous Quest Needed";
+			lRequiredQuest.TextAlign = ContentAlignment.MiddleRight;
+			lRequiredQuest.Visible = false;
+			// 
+			// btnPreviousQuestNeeded
+			// 
+			btnPreviousQuestNeeded.BackColor = Color.FromArgb(40, 40, 40);
+			btnPreviousQuestNeeded.FlatAppearance.BorderColor = Color.FromArgb(91, 85, 76);
+			btnPreviousQuestNeeded.FlatAppearance.MouseDownBackColor = Color.FromArgb(40, 40, 40);
+			btnPreviousQuestNeeded.FlatAppearance.MouseOverBackColor = Color.FromArgb(60, 56, 54);
+			btnPreviousQuestNeeded.FlatStyle = FlatStyle.Flat;
+			btnPreviousQuestNeeded.ForeColor = Color.FromArgb(208, 203, 148);
+			btnPreviousQuestNeeded.ImageAlign = ContentAlignment.MiddleLeft;
+			btnPreviousQuestNeeded.Location = new Point(684, 84);
+			btnPreviousQuestNeeded.Margin = new Padding(4, 3, 4, 3);
+			btnPreviousQuestNeeded.Name = "btnPreviousQuestNeeded";
+			btnPreviousQuestNeeded.Size = new Size(323, 27);
+			btnPreviousQuestNeeded.TabIndex = 1062;
+			btnPreviousQuestNeeded.UseVisualStyleBackColor = false;
+			btnPreviousQuestNeeded.Visible = false;
+			// 
+			// groupBox6
+			// 
+			groupBox6.Controls.Add(cbRvRGradeSelector);
+			groupBox6.Controls.Add(label36);
+			groupBox6.Controls.Add(cbRvRValueSelector);
+			groupBox6.Controls.Add(label37);
+			groupBox6.ForeColor = Color.FromArgb(208, 203, 148);
+			groupBox6.Location = new Point(298, 171);
+			groupBox6.Margin = new Padding(4, 3, 4, 3);
+			groupBox6.Name = "groupBox6";
+			groupBox6.Padding = new Padding(4, 3, 4, 3);
+			groupBox6.Size = new Size(240, 80);
+			groupBox6.TabIndex = 1061;
+			groupBox6.TabStop = false;
+			groupBox6.Text = "RvR Data";
+			// 
+			// cbRvRGradeSelector
+			// 
+			cbRvRGradeSelector.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+			cbRvRGradeSelector.BackColor = Color.FromArgb(28, 30, 31);
+			cbRvRGradeSelector.DropDownStyle = ComboBoxStyle.DropDownList;
+			cbRvRGradeSelector.Enabled = false;
+			cbRvRGradeSelector.ForeColor = Color.FromArgb(208, 203, 148);
+			cbRvRGradeSelector.FormattingEnabled = true;
+			cbRvRGradeSelector.Location = new Point(54, 51);
+			cbRvRGradeSelector.Margin = new Padding(4, 3, 4, 3);
+			cbRvRGradeSelector.Name = "cbRvRGradeSelector";
+			cbRvRGradeSelector.Size = new Size(178, 23);
+			cbRvRGradeSelector.TabIndex = 1007;
+			// 
+			// label36
+			// 
+			label36.AutoSize = true;
+			label36.ForeColor = Color.FromArgb(208, 203, 148);
+			label36.Location = new Point(9, 55);
+			label36.Margin = new Padding(4, 0, 4, 0);
+			label36.Name = "label36";
+			label36.Size = new Size(38, 15);
+			label36.TabIndex = 1008;
+			label36.Text = "Grade";
+			label36.TextAlign = ContentAlignment.MiddleRight;
+			// 
+			// cbRvRValueSelector
+			// 
+			cbRvRValueSelector.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+			cbRvRValueSelector.BackColor = Color.FromArgb(28, 30, 31);
+			cbRvRValueSelector.DropDownStyle = ComboBoxStyle.DropDownList;
+			cbRvRValueSelector.ForeColor = Color.FromArgb(208, 203, 148);
+			cbRvRValueSelector.FormattingEnabled = true;
+			cbRvRValueSelector.Location = new Point(54, 22);
+			cbRvRValueSelector.Margin = new Padding(4, 3, 4, 3);
+			cbRvRValueSelector.Name = "cbRvRValueSelector";
+			cbRvRValueSelector.Size = new Size(178, 23);
+			cbRvRValueSelector.TabIndex = 16;
+			// 
+			// label37
+			// 
+			label37.AutoSize = true;
+			label37.ForeColor = Color.FromArgb(208, 203, 148);
+			label37.Location = new Point(12, 26);
+			label37.Margin = new Padding(4, 0, 4, 0);
+			label37.Name = "label37";
+			label37.Size = new Size(35, 15);
+			label37.TabIndex = 1006;
+			label37.Text = "Value";
+			label37.TextAlign = ContentAlignment.MiddleRight;
 			// 
 			// tbNeededExperience
 			// 
@@ -216,7 +774,7 @@ namespace LastChaos_ToolBoxNG
 			tbNeededExperience.Location = new Point(687, 55);
 			tbNeededExperience.Margin = new Padding(4, 3, 4, 3);
 			tbNeededExperience.Name = "tbNeededExperience";
-			tbNeededExperience.Size = new Size(80, 23);
+			tbNeededExperience.Size = new Size(320, 23);
 			tbNeededExperience.TabIndex = 1057;
 			tbNeededExperience.TextAlign = HorizontalAlignment.Center;
 			// 
@@ -371,27 +929,6 @@ namespace LastChaos_ToolBoxNG
 			label7.TextAlign = ContentAlignment.MiddleRight;
 			label7.Visible = false;
 			// 
-			// groupBox5
-			// 
-			groupBox5.Controls.Add(comboBox1);
-			groupBox5.Controls.Add(button1);
-			groupBox5.Controls.Add(label13);
-			groupBox5.Controls.Add(label14);
-			groupBox5.Controls.Add(cbZoneNumSelector);
-			groupBox5.Controls.Add(btnNPCID);
-			groupBox5.Controls.Add(label12);
-			groupBox5.Controls.Add(lbStartFrom);
-			groupBox5.Controls.Add(cbStartFrom);
-			groupBox5.Controls.Add(label4);
-			groupBox5.ForeColor = Color.FromArgb(208, 203, 148);
-			groupBox5.Location = new Point(545, 86);
-			groupBox5.Margin = new Padding(4, 3, 4, 3);
-			groupBox5.Name = "groupBox5";
-			groupBox5.Padding = new Padding(4, 3, 4, 3);
-			groupBox5.Size = new Size(582, 115);
-			groupBox5.TabIndex = 1048;
-			groupBox5.TabStop = false;
-			// 
 			// btnUpdate
 			// 
 			btnUpdate.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
@@ -404,7 +941,7 @@ namespace LastChaos_ToolBoxNG
 			btnUpdate.Location = new Point(7, 22);
 			btnUpdate.Margin = new Padding(4, 3, 4, 3);
 			btnUpdate.Name = "btnUpdate";
-			btnUpdate.Size = new Size(1156, 27);
+			btnUpdate.Size = new Size(1000, 27);
 			btnUpdate.TabIndex = 999;
 			btnUpdate.Text = "Update";
 			btnUpdate.UseVisualStyleBackColor = false;
@@ -470,6 +1007,7 @@ namespace LastChaos_ToolBoxNG
 			// 
 			// tbConditionDescription
 			// 
+			tbConditionDescription.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
 			tbConditionDescription.BackColor = Color.FromArgb(28, 30, 31);
 			tbConditionDescription.BorderStyle = BorderStyle.FixedSingle;
 			tbConditionDescription.ForeColor = Color.FromArgb(208, 203, 148);
@@ -495,6 +1033,7 @@ namespace LastChaos_ToolBoxNG
 			// 
 			// tbRewardDescription
 			// 
+			tbRewardDescription.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
 			tbRewardDescription.BackColor = Color.FromArgb(28, 30, 31);
 			tbRewardDescription.BorderStyle = BorderStyle.FixedSingle;
 			tbRewardDescription.ForeColor = Color.FromArgb(208, 203, 148);
@@ -559,6 +1098,7 @@ namespace LastChaos_ToolBoxNG
 			// 
 			// tbStartDescription
 			// 
+			tbStartDescription.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
 			tbStartDescription.BackColor = Color.FromArgb(28, 30, 31);
 			tbStartDescription.BorderStyle = BorderStyle.FixedSingle;
 			tbStartDescription.ForeColor = Color.FromArgb(208, 203, 148);
@@ -646,211 +1186,19 @@ namespace LastChaos_ToolBoxNG
 			tbSearch.TextChanged += tbSearch_TextChanged;
 			tbSearch.KeyDown += tbSearch_KeyDown;
 			// 
-			// groupBox6
+			// panel1
 			// 
-			groupBox6.Controls.Add(cbRvRGradeSelector);
-			groupBox6.Controls.Add(label36);
-			groupBox6.Controls.Add(cbRvRValueSelector);
-			groupBox6.Controls.Add(label37);
-			groupBox6.ForeColor = Color.FromArgb(208, 203, 148);
-			groupBox6.Location = new Point(298, 171);
-			groupBox6.Margin = new Padding(4, 3, 4, 3);
-			groupBox6.Name = "groupBox6";
-			groupBox6.Padding = new Padding(4, 3, 4, 3);
-			groupBox6.Size = new Size(151, 80);
-			groupBox6.TabIndex = 1061;
-			groupBox6.TabStop = false;
-			groupBox6.Text = "RvR Data";
-			// 
-			// cbRvRGradeSelector
-			// 
-			cbRvRGradeSelector.BackColor = Color.FromArgb(28, 30, 31);
-			cbRvRGradeSelector.DropDownStyle = ComboBoxStyle.DropDownList;
-			cbRvRGradeSelector.Enabled = false;
-			cbRvRGradeSelector.ForeColor = Color.FromArgb(208, 203, 148);
-			cbRvRGradeSelector.FormattingEnabled = true;
-			cbRvRGradeSelector.Location = new Point(54, 51);
-			cbRvRGradeSelector.Margin = new Padding(4, 3, 4, 3);
-			cbRvRGradeSelector.Name = "cbRvRGradeSelector";
-			cbRvRGradeSelector.Size = new Size(89, 23);
-			cbRvRGradeSelector.TabIndex = 1007;
-			// 
-			// label36
-			// 
-			label36.AutoSize = true;
-			label36.ForeColor = Color.FromArgb(208, 203, 148);
-			label36.Location = new Point(9, 55);
-			label36.Margin = new Padding(4, 0, 4, 0);
-			label36.Name = "label36";
-			label36.Size = new Size(38, 15);
-			label36.TabIndex = 1008;
-			label36.Text = "Grade";
-			label36.TextAlign = ContentAlignment.MiddleRight;
-			// 
-			// cbRvRValueSelector
-			// 
-			cbRvRValueSelector.BackColor = Color.FromArgb(28, 30, 31);
-			cbRvRValueSelector.DropDownStyle = ComboBoxStyle.DropDownList;
-			cbRvRValueSelector.ForeColor = Color.FromArgb(208, 203, 148);
-			cbRvRValueSelector.FormattingEnabled = true;
-			cbRvRValueSelector.Location = new Point(54, 22);
-			cbRvRValueSelector.Margin = new Padding(4, 3, 4, 3);
-			cbRvRValueSelector.Name = "cbRvRValueSelector";
-			cbRvRValueSelector.Size = new Size(89, 23);
-			cbRvRValueSelector.TabIndex = 16;
-			// 
-			// label37
-			// 
-			label37.AutoSize = true;
-			label37.ForeColor = Color.FromArgb(208, 203, 148);
-			label37.Location = new Point(12, 26);
-			label37.Margin = new Padding(4, 0, 4, 0);
-			label37.Name = "label37";
-			label37.Size = new Size(35, 15);
-			label37.TabIndex = 1006;
-			label37.Text = "Value";
-			label37.TextAlign = ContentAlignment.MiddleRight;
-			// 
-			// lRequiredQuest
-			// 
-			lRequiredQuest.AutoSize = true;
-			lRequiredQuest.ForeColor = Color.FromArgb(208, 203, 148);
-			lRequiredQuest.Location = new Point(775, 59);
-			lRequiredQuest.Margin = new Padding(4, 0, 4, 0);
-			lRequiredQuest.Name = "lRequiredQuest";
-			lRequiredQuest.Size = new Size(130, 15);
-			lRequiredQuest.TabIndex = 1063;
-			lRequiredQuest.Text = "Previous Quest Needed";
-			lRequiredQuest.TextAlign = ContentAlignment.MiddleRight;
-			lRequiredQuest.Visible = false;
-			// 
-			// btnPreviousQuestNeeded
-			// 
-			btnPreviousQuestNeeded.BackColor = Color.FromArgb(40, 40, 40);
-			btnPreviousQuestNeeded.FlatAppearance.BorderColor = Color.FromArgb(91, 85, 76);
-			btnPreviousQuestNeeded.FlatAppearance.MouseDownBackColor = Color.FromArgb(40, 40, 40);
-			btnPreviousQuestNeeded.FlatAppearance.MouseOverBackColor = Color.FromArgb(60, 56, 54);
-			btnPreviousQuestNeeded.FlatStyle = FlatStyle.Flat;
-			btnPreviousQuestNeeded.ForeColor = Color.FromArgb(208, 203, 148);
-			btnPreviousQuestNeeded.ImageAlign = ContentAlignment.MiddleLeft;
-			btnPreviousQuestNeeded.Location = new Point(913, 53);
-			btnPreviousQuestNeeded.Margin = new Padding(4, 3, 4, 3);
-			btnPreviousQuestNeeded.Name = "btnPreviousQuestNeeded";
-			btnPreviousQuestNeeded.Size = new Size(250, 27);
-			btnPreviousQuestNeeded.TabIndex = 1062;
-			btnPreviousQuestNeeded.UseVisualStyleBackColor = false;
-			btnPreviousQuestNeeded.Visible = false;
-			// 
-			// btnNPCID
-			// 
-			btnNPCID.BackColor = Color.FromArgb(40, 40, 40);
-			btnNPCID.FlatAppearance.BorderColor = Color.FromArgb(91, 85, 76);
-			btnNPCID.FlatAppearance.MouseDownBackColor = Color.FromArgb(40, 40, 40);
-			btnNPCID.FlatAppearance.MouseOverBackColor = Color.FromArgb(60, 56, 54);
-			btnNPCID.FlatStyle = FlatStyle.Flat;
-			btnNPCID.ForeColor = Color.FromArgb(208, 203, 148);
-			btnNPCID.ImageAlign = ContentAlignment.MiddleLeft;
-			btnNPCID.Location = new Point(74, 51);
-			btnNPCID.Margin = new Padding(4, 3, 4, 3);
-			btnNPCID.Name = "btnNPCID";
-			btnNPCID.Size = new Size(250, 27);
-			btnNPCID.TabIndex = 1065;
-			btnNPCID.UseVisualStyleBackColor = false;
-			// 
-			// lbStartFrom
-			// 
-			lbStartFrom.AutoSize = true;
-			lbStartFrom.ForeColor = Color.FromArgb(208, 203, 148);
-			lbStartFrom.Location = new Point(8, 57);
-			lbStartFrom.Margin = new Padding(4, 0, 4, 0);
-			lbStartFrom.Name = "lbStartFrom";
-			lbStartFrom.Size = new Size(58, 15);
-			lbStartFrom.TabIndex = 1064;
-			lbStartFrom.Text = "Start NPC";
-			lbStartFrom.TextAlign = ContentAlignment.MiddleRight;
-			// 
-			// cbZoneNumSelector
-			// 
-			cbZoneNumSelector.BackColor = Color.FromArgb(28, 30, 31);
-			cbZoneNumSelector.DropDownStyle = ComboBoxStyle.DropDownList;
-			cbZoneNumSelector.ForeColor = Color.FromArgb(208, 203, 148);
-			cbZoneNumSelector.FormattingEnabled = true;
-			cbZoneNumSelector.Location = new Point(374, 53);
-			cbZoneNumSelector.Margin = new Padding(4, 3, 4, 3);
-			cbZoneNumSelector.Name = "cbZoneNumSelector";
-			cbZoneNumSelector.Size = new Size(200, 23);
-			cbZoneNumSelector.TabIndex = 1064;
-			// 
-			// label12
-			// 
-			label12.AutoSize = true;
-			label12.ForeColor = Color.FromArgb(208, 203, 148);
-			label12.Location = new Point(332, 57);
-			label12.Margin = new Padding(4, 0, 4, 0);
-			label12.Name = "label12";
-			label12.Size = new Size(34, 15);
-			label12.TabIndex = 1065;
-			label12.Text = "Zone";
-			label12.TextAlign = ContentAlignment.MiddleRight;
-			// 
-			// comboBox1
-			// 
-			comboBox1.BackColor = Color.FromArgb(28, 30, 31);
-			comboBox1.DropDownStyle = ComboBoxStyle.DropDownList;
-			comboBox1.ForeColor = Color.FromArgb(208, 203, 148);
-			comboBox1.FormattingEnabled = true;
-			comboBox1.Location = new Point(374, 86);
-			comboBox1.Margin = new Padding(4, 3, 4, 3);
-			comboBox1.Name = "comboBox1";
-			comboBox1.Size = new Size(200, 23);
-			comboBox1.TabIndex = 1066;
-			// 
-			// button1
-			// 
-			button1.BackColor = Color.FromArgb(40, 40, 40);
-			button1.FlatAppearance.BorderColor = Color.FromArgb(91, 85, 76);
-			button1.FlatAppearance.MouseDownBackColor = Color.FromArgb(40, 40, 40);
-			button1.FlatAppearance.MouseOverBackColor = Color.FromArgb(60, 56, 54);
-			button1.FlatStyle = FlatStyle.Flat;
-			button1.ForeColor = Color.FromArgb(208, 203, 148);
-			button1.ImageAlign = ContentAlignment.MiddleLeft;
-			button1.Location = new Point(74, 84);
-			button1.Margin = new Padding(4, 3, 4, 3);
-			button1.Name = "button1";
-			button1.Size = new Size(250, 27);
-			button1.TabIndex = 1068;
-			button1.UseVisualStyleBackColor = false;
-			// 
-			// label13
-			// 
-			label13.AutoSize = true;
-			label13.ForeColor = Color.FromArgb(208, 203, 148);
-			label13.Location = new Point(332, 90);
-			label13.Margin = new Padding(4, 0, 4, 0);
-			label13.Name = "label13";
-			label13.Size = new Size(34, 15);
-			label13.TabIndex = 1069;
-			label13.Text = "Zone";
-			label13.TextAlign = ContentAlignment.MiddleRight;
-			// 
-			// label14
-			// 
-			label14.AutoSize = true;
-			label14.ForeColor = Color.FromArgb(208, 203, 148);
-			label14.Location = new Point(8, 90);
-			label14.Margin = new Padding(4, 0, 4, 0);
-			label14.Name = "label14";
-			label14.Size = new Size(54, 15);
-			label14.TabIndex = 1067;
-			label14.Text = "End NPC";
-			label14.TextAlign = ContentAlignment.MiddleRight;
+			panel1.Location = new Point(0, 11);
+			panel1.Name = "panel1";
+			panel1.Size = new Size(1015, 526);
+			panel1.TabIndex = 1087;
 			// 
 			// QuestEditor
 			// 
 			AutoScaleDimensions = new SizeF(7F, 15F);
 			AutoScaleMode = AutoScaleMode.Font;
 			BackColor = Color.FromArgb(40, 40, 40);
-			ClientSize = new Size(1509, 561);
+			ClientSize = new Size(1353, 561);
 			Controls.Add(tbSearch);
 			Controls.Add(btnDelete);
 			Controls.Add(btnCopy);
@@ -871,12 +1219,10 @@ namespace LastChaos_ToolBoxNG
 			Load += RareOptionEditor_LoadAsync;
 			groupBox1.ResumeLayout(false);
 			groupBox1.PerformLayout();
-			groupBox5.ResumeLayout(false);
-			groupBox5.PerformLayout();
-			groupBox2.ResumeLayout(false);
-			groupBox2.PerformLayout();
 			groupBox6.ResumeLayout(false);
 			groupBox6.PerformLayout();
+			groupBox2.ResumeLayout(false);
+			groupBox2.PerformLayout();
 			ResumeLayout(false);
 			PerformLayout();
 
@@ -904,7 +1250,6 @@ namespace LastChaos_ToolBoxNG
 		private Label label7;
 		private TextBox tbMinLevel;
 		private Label label8;
-		private GroupBox groupBox5;
 		private CheckBox cbEnable;
 		private TextBox tbStartDescription;
 		private Label label19;
@@ -937,5 +1282,29 @@ namespace LastChaos_ToolBoxNG
 		private Button button1;
 		private Label label13;
 		private Label label14;
+		private Label label17;
+		private Label label18;
+		private Label label10;
+		private Label label11;
+		private Label label15;
+		private TextBox tbItem2RequiredAmount;
+		private Button btnItem2Required;
+		private Label label16;
+		private Label label6;
+		private TextBox tbItem1RequiredAmount;
+		private Button btnItem1Required;
+		private Label label9;
+		private Label label45;
+		private TextBox tbItem0RequiredAmount;
+		private Button btnItem0Required;
+		private Label label24;
+		private TextBox tbItem3RequiredAmount;
+		private TextBox tbItem4RequiredAmount;
+		private Button btnItem4Required;
+		private Button btnItem3Required;
+		private GroupBox groupBox3;
+		private GroupBox groupBox4;
+		private GroupBox groupBox5;
+		private Panel panel1;
 	}
 }

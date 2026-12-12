@@ -44,7 +44,7 @@
 	public const int MAX_WEARING = 12;                 // Standard
 	public const int MAX_SET_ITEM_OPTION = 11;         // Standard
 	public const int DEF_NEED_ITEM_COUNT = 6;          // Standard
-	public const int MAX_AREA_COUNT = 64;              // NicolasG Custom (I think original value is 300)
+	public const int DEF_EXTRA_MAX = 64;               // Standard
 	public const int MAX_FACTORY_ITEM_STUFF = 5;       // Standard
 	//public const int MAX_SEAL_TYPE_SKILL = 10;			// Standard
 	public const int MAX_NPC_DROPITEM = 20;            // Standard

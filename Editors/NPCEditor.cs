@@ -775,6 +775,13 @@ namespace LastChaos_ToolBoxNG
 
 			cbAttackTypeSelector.EndUpdate();
 			/****************************************/
+			cbExtraZone.BeginUpdate();
+
+			for (int i = 0; i < Defs.DEF_EXTRA_MAX; i++)
+				cbExtraZone.Items.Add(i);
+
+			cbExtraZone.EndUpdate();
+			/****************************************/
 			cbRvRValueSelector.BeginUpdate();
 
 			foreach (string strSyndicateType in Defs.SyndicateTypesNGrades.Keys)
@@ -1224,7 +1231,7 @@ namespace LastChaos_ToolBoxNG
 
 			int nExtraZone = Convert.ToInt32(pTempNPCRow["a_extra_flag"]);
 
-			if (nExtraZone < 0 || nExtraZone > 63)
+			if (nExtraZone < 0 || nExtraZone > Defs.DEF_EXTRA_MAX)
 				pMain.Logger(LogTypes.Error, $"NPC Editor > NPC: {nNPCID} Error: a_extra_flag out of range.");
 			else
 				cbExtraZone.SelectedIndex = nExtraZone;

@@ -23,13 +23,13 @@
 
 			if (bUnsavedChanges)
 			{
-				if (pMain.pTables.RareOptionTable.Select("a_index=" + pTempQuestRow["a_index"]).FirstOrDefault() != null)	// the current selected Quest, it is not temporary.
+				if (pMain.pTables.RareOptionTable.Select("a_index=" + pTempQuestRow["a_index"]).FirstOrDefault() != null)   // the current selected Quest, it is not temporary.
 				{
 					DialogResult pDialogReturn = MessageBox.Show("There are unsaved changes. If you proceed, your changes will be discarded.\nDo you want to continue?", "Quest Editor", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
 					if (pDialogReturn != DialogResult.Yes)
 						bProceed = false;
 				}
-				else	// the current selected Option is temporary.
+				else    // the current selected Option is temporary.
 				{
 					DialogResult pDialogReturn = MessageBox.Show("The current Quest is temporary, if you don't press Update. Do you want to continue and lose all the information regarding it?", "Quest Editor", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
 					if (pDialogReturn != DialogResult.Yes)
@@ -127,10 +127,7 @@
 			}
 
 			cbType0.EndUpdate();
-#if ENABLE_TYPE
-			label7.Visible = true;
-			cbTypeSelector.Visible = true;
-#endif
+
 #if DEBUG
 			Stopwatch stopwatch = Stopwatch.StartNew();
 #endif
@@ -269,7 +266,7 @@
 			for (int i = 0; i < Defs.DEF_RAREOPTION_MAX; i++)
 			{
 				cbObj = (ComboBox)Controls.Find("cbOptionID" + i, true)[0];
-				
+
 				cbObj.Enabled = true;
 
 				for (int j = 0; j < cbObj.Items.Count; j++)
@@ -432,7 +429,7 @@
 					"a_option_prob9"
 				];
 
-				List<string> listVarcharColumns = new();	// Here add all varchar columns.
+				List<string> listVarcharColumns = new();    // Here add all varchar columns.
 
 				foreach (string strNation in pMain.pSettings.NationSupported)
 					listVarcharColumns.Add("a_prefix_" + strNation.ToLower());
@@ -461,7 +458,7 @@
 					}
 					else
 					{
-						if ((nNewRareOptionID = pMain.AskForIndex(this.Text, "a_index")) == -1)	// I don't test it...
+						if ((nNewRareOptionID = pMain.AskForIndex(this.Text, "a_index")) == -1) // I don't test it...
 							return;
 					}
 				}
@@ -772,7 +769,7 @@
 				}
 			}
 		}
-		
+
 		private void cbOptionLevel0_SelectedIndexChanged(object sender, EventArgs e) { OptionLevelAction(0); }
 		private void cbOptionLevel1_SelectedIndexChanged(object sender, EventArgs e) { OptionLevelAction(1); }
 		private void cbOptionLevel2_SelectedIndexChanged(object sender, EventArgs e) { OptionLevelAction(2); }
@@ -821,7 +818,7 @@
 
 			// Check if RareOtion exist in Global Table, if exist, do a UPDATE. If not, do a INSERT.
 			DataRow? pRareOptionTableRow = pMain.pTables.RareOptionTable?.Select("a_index=" + nItemID).FirstOrDefault();
-			if (pRareOptionTableRow != null)	// UPDATE
+			if (pRareOptionTableRow != null)    // UPDATE
 			{
 				// Compose UPDATE Query.
 				strbuilderQuery.Append($"UPDATE {pMain.pSettings.DBData}.t_rareoption SET");
@@ -833,7 +830,7 @@
 
 				strbuilderQuery.Append($" WHERE a_index={nItemID};");
 			}
-			else	// INSERT
+			else    // INSERT
 			{
 				// Compose INSERT Query.
 				StringBuilder strColumnsNames = new();

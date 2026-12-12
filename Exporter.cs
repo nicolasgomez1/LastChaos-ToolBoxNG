@@ -2932,7 +2932,7 @@ namespace LastChaos_ToolBoxNG
 
 							lExtraFlag = 1L << Convert.ToInt32(pRow["a_extra_flag"]);
 
-							for (int i = 0; i < Defs.MAX_AREA_COUNT; i++)
+							for (int i = 0; i < Defs.DEF_EXTRA_MAX; i++)
 							{
 								lFlag = (1L << i);
 

@@ -663,7 +663,7 @@
 					menuStartSeriousModeler.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\Modeler.exe"); };
 
 					ToolStripMenuItem menuStartUITool = new("Open UITool");
-					menuStartUITool.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\UITool.exe"); };
+					menuStartUITool.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\UITool\\UITool.exe"); };
 
 					ToolStripMenuItem menuStartPersistentSymbolTool = new("Open PersistentSymbolTool");
 					menuStartPersistentSymbolTool.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\PersistentSymbolTool.exe"); };
