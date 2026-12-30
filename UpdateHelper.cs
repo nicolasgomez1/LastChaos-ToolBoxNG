@@ -5,7 +5,7 @@ namespace LastChaos_ToolBoxNG
 	public partial class UpdateHelper : Form
 	{
 		private readonly Main pMain;
-		private string strWorkingDirectory = "UpdateHelperWorkFolder\\";
+		private string strWorkingDirectory = "UpdateHelper_WorkingDirectory\\";
 		private FileSystemWatcher pFileSystemWatcher = new()
 		{
 			NotifyFilter = NotifyFilters.FileName | NotifyFilters.LastWrite | NotifyFilters.DirectoryName,
@@ -101,6 +101,8 @@ namespace LastChaos_ToolBoxNG
 
 		private void ChangeStageState(int nStage, int nState)   // nState Argument: 1 = Completed, 2 = Failed, 3 = Working...
 		{
+			// TODO: Esto no es más que un dummy, hay que hacer bien la función.
+
 			string strText = tvStage.Nodes[nStage].Text;
 			Color Color = Color.FromArgb(208, 203, 148);
 			//✅❌

@@ -663,10 +663,13 @@
 					menuStartSeriousModeler.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\Modeler.exe"); };
 
 					ToolStripMenuItem menuStartUITool = new("Open UITool");
-					menuStartUITool.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\UITool\\UITool.exe"); };
+					menuStartUITool.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\UITool.exe"); };
 
 					ToolStripMenuItem menuStartPersistentSymbolTool = new("Open PersistentSymbolTool");
 					menuStartPersistentSymbolTool.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\PersistentSymbolTool.exe"); };
+
+					ToolStripMenuItem menuStartFontGen = new("Open FontGen");
+					menuStartFontGen.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\Bin\\Tools\\FontGen.exe"); };
 
 					ToolStripMenuItem menuStartLC = new("Open LC");
 					menuStartLC.Click += (_, _) => { RunExecutable(pMain.pSettings.ClientPath + "\\LC.exe"); };
@@ -683,6 +686,8 @@
 						menuStartUITool,
 						new ToolStripSeparator(),
 						menuStartPersistentSymbolTool,
+						new ToolStripSeparator(),
+						menuStartFontGen,
 						new ToolStripSeparator(),
 						menuStartLC
 					);
